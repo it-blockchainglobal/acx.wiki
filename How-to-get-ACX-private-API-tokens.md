@@ -23,3 +23,6 @@ Create your API token at settings/API Tokens page. Enter a label name for the to
 
 The token is generated, and displayed for you. Copy the token, and paste it somewhere secure. Once you close this window, the full token will never be displayed again.
 ![](https://github.com/it-blockchainglobal/acx/blob/master/img/api-token.png?raw=true)
+
+# ACX private API usage limitations
+6000 requests/keypair/5minutes, you can contact ACX if you need more
